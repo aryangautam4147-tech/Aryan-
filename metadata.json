@@ -1,0 +1,5 @@
+{
+  "name": "SSCIQ",
+  "description": "Generate instant quizzes on any subject using AI. Analyze exam patterns from photos, PDFs, and videos to create new practice questions.",
+  "requestFramePermissions": ["camera"]
+}
